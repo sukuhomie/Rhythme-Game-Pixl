@@ -22,3 +22,18 @@ so download for demos/playable test might not be in the main branch instantly bu
 
 
 Last update: 20/11/2026
+
+
+
+
+Credits:
+
+Heavily inspired by: https://store.steampowered.com/app/1374860/Nocturne/
+
+
+i did use a tutorial at first for the rhythm game side so credits is due: https://www.youtube.com/watch?v=lhrqsUZ45j8
+
+
+kasane teto
+
+im probably gonna put some toby fox songs so play his games hes the GOAT
