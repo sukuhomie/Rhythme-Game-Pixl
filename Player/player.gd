@@ -1,9 +1,4 @@
-# wall jump; dash
-
-# ennemis: https://www.youtube-nocookie.com/embed/9u59U-DWNJs?playlist=9u59U-DWNJs&autoplay=1&iv_load_policy=3&loop=1&start=
-
 extends CharacterBody2D
-
 
 var speed: float = 150.0
 var jump_velocity: float = -300.0
@@ -12,7 +7,7 @@ var jump_amount: int = 1
 var acceleration: float = 500.0
 
 var is_dashing: bool = false
-var dashing_amount: int = 1 
+var dashing_amount: int = 1
 var dash_speed: float = 500.0
 
 var is_sprinting: bool = false
@@ -62,9 +57,6 @@ func _physics_process(delta: float) -> void:
 		if Input.is_action_just_pressed("jump") and is_wall_jumping == false:
 			wall_logic()
 	
-	if Input.is_action_just_pressed("dash"):
-		dash_cloak()
-	
 	if Input.is_action_just_pressed("test"):
 		print(global_position)
 		
@@ -103,24 +95,3 @@ func wall_jummping():
 	is_wall_jumping = true
 	await get_tree().create_timer(0.3).timeout
 	is_wall_jumping = false
-
-func dash():
-	if dashing_amount > 0:
-		if facing_right == true:
-			velocity.x = dash_speed
-			await get_tree().create_timer(1).timeout
-		elif facing_right == false:
-			velocity.x = -dash_speed
-			await get_tree().create_timer(1).timeout
-		
-
-func dash_cloak():
-	velocity.y = 0.0
-	is_dashing = true
-	dash()
-	await get_tree().create_timer(1).timeout
-	velocity.y = 200.0
-	is_dashing = false
-
-func fight():
-	pass

@@ -1,4 +1,3 @@
-# player_controller.gd
 extends CharacterBody2D
 
 @export_category("movement variable")

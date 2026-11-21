@@ -11,7 +11,7 @@ func _ready() -> void:
 			player.global_position = door_1.global_position
 		"door_2" :
 			player.global_position = door_2.global_position
-	await get_tree().create_timer(1).timeout
+	await get_tree().create_timer(0.5).timeout
 	change_scene_ok = true
 
 func _on_door_1_body_entered(body: Node2D) -> void:

@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://d3w2jgjvbuy8c" path="res://Player/player.tscn" id="1_l8ldw"]
 [ext_resource type="Script" uid="uid://i1pvu0mrwu7n" path="res://levels/level_test_2.gd" id="1_pd0m3"]
 [ext_resource type="Texture2D" uid="uid://c8qlnegv0qnro" path="res://assets/sprites/world_tileset.png" id="2_pd0m3"]
+[ext_resource type="Script" uid="uid://du6ng2fo4yuru" path="res://Player/camera_follow.gd" id="4_djxo2"]
+[ext_resource type="Texture2D" uid="uid://c4kvhcvcngmwr" path="res://assets/black_square.png" id="5_avwfh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8bspm"]
 size = Vector2(49, 22)
@@ -268,9 +270,39 @@ position = Vector2(484, -123)
 [node name="Player" parent="." unique_id=573494458 instance=ExtResource("1_l8ldw")]
 position = Vector2(0, 99)
 
-[node name="Timer" type="Timer" parent="." unique_id=1313398364]
-autostart = true
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1555429402]
+zoom = Vector2(3, 3)
+script = ExtResource("4_djxo2")
+
+[node name="Camera" type="Node2D" parent="." unique_id=1353619307]
+
+[node name="CameraTransition" type="Node2D" parent="Camera" unique_id=2072601253]
+
+[node name="FadeSquare" type="Sprite2D" parent="Camera/CameraTransition" unique_id=1124961183]
+texture = ExtResource("5_avwfh")
+
+[node name="BlackSquare2" type="Sprite2D" parent="Camera/CameraTransition" unique_id=219147827]
+position = Vector2(540, 0)
+scale = Vector2(1.2796112, 0.31854165)
+texture = ExtResource("5_avwfh")
+
+[node name="BlackSquare3" type="Sprite2D" parent="Camera/CameraTransition" unique_id=506481714]
+position = Vector2(-540, 120)
+scale = Vector2(1.242233, 0.46133336)
+texture = ExtResource("5_avwfh")
+
+[node name="BlackSquare1" type="Sprite2D" parent="Camera/CameraTransition" unique_id=1177170449]
+position = Vector2(-540, -120)
+scale = Vector2(1.2434161, 0.45974758)
+texture = ExtResource("5_avwfh")
+
+[node name="CameraMarkers" type="Node2D" parent="Camera" unique_id=414639494]
+
+[node name="MarkerLeft" type="Marker2D" parent="Camera/CameraMarkers" unique_id=593914705]
+position = Vector2(-540, 0)
+
+[node name="MarkerRight" type="Marker2D" parent="Camera/CameraMarkers" unique_id=613987044]
+position = Vector2(540, 0)
 
 [connection signal="body_entered" from="door_2" to="." method="_on_door_2_body_entered"]
 [connection signal="body_entered" from="door_1" to="." method="_on_door_1_body_entered"]
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -101,9 +101,6 @@ visibility_layer = 3
 position = Vector2(0, -12.25)
 shape = SubResource("RectangleShape2D_qkgs8")
 
-[node name="Cameraplayer" type="Camera2D" parent="." unique_id=2062204766]
-zoom = Vector2(3, 3)
-
 [node name="Ray_cast" type="Node2D" parent="." unique_id=1407782309]
 
 [node name="ray" type="RayCast2D" parent="Ray_cast" unique_id=213637459]

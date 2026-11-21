@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://bsxj0wpoh08ye" path="res://levels/level_test_4.gd" id="1_naajf"]
 [ext_resource type="Texture2D" uid="uid://c8qlnegv0qnro" path="res://assets/sprites/world_tileset.png" id="2_q1icp"]
 [ext_resource type="PackedScene" uid="uid://d3w2jgjvbuy8c" path="res://Player/player.tscn" id="3_1gdf3"]
+[ext_resource type="Script" uid="uid://du6ng2fo4yuru" path="res://Player/camera_follow.gd" id="4_q1icp"]
+[ext_resource type="Texture2D" uid="uid://c4kvhcvcngmwr" path="res://assets/black_square.png" id="5_1gdf3"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_naajf"]
 texture = ExtResource("2_q1icp")
@@ -231,7 +233,7 @@ terrain_set_0/terrain_0/color = Color(0.62372226, 0.13882488, 0.55026025, 1)
 sources/0 = SubResource("TileSetAtlasSource_naajf")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_naajf"]
-size = Vector2(16, 64)
+size = Vector2(14, 64)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_q1icp"]
 size = Vector2(64, 32)
@@ -258,7 +260,7 @@ position = Vector2(250, 182)
 [node name="door_1" type="Area2D" parent="." unique_id=387182278]
 
 [node name="door_1" type="CollisionShape2D" parent="door_1" unique_id=727803944]
-position = Vector2(8, 64)
+position = Vector2(-5, 64)
 shape = SubResource("RectangleShape2D_naajf")
 
 [node name="door_2" type="Area2D" parent="." unique_id=1240914345]
@@ -267,8 +269,39 @@ shape = SubResource("RectangleShape2D_naajf")
 position = Vector2(288, 224)
 shape = SubResource("RectangleShape2D_q1icp")
 
-[node name="Timer" type="Timer" parent="." unique_id=626478734]
-autostart = true
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2097980020]
+zoom = Vector2(3, 3)
+script = ExtResource("4_q1icp")
+
+[node name="Camera" type="Node2D" parent="." unique_id=658389070]
+
+[node name="CameraTransition" type="Node2D" parent="Camera" unique_id=1930507677]
+
+[node name="FadeSquare" type="Sprite2D" parent="Camera/CameraTransition" unique_id=1661916157]
+texture = ExtResource("5_1gdf3")
+
+[node name="BlackSquare2" type="Sprite2D" parent="Camera/CameraTransition" unique_id=1135421895]
+position = Vector2(540, 0)
+scale = Vector2(1.2796112, 0.31854165)
+texture = ExtResource("5_1gdf3")
+
+[node name="BlackSquare3" type="Sprite2D" parent="Camera/CameraTransition" unique_id=186283415]
+position = Vector2(-540, 120)
+scale = Vector2(1.242233, 0.46133336)
+texture = ExtResource("5_1gdf3")
+
+[node name="BlackSquare1" type="Sprite2D" parent="Camera/CameraTransition" unique_id=959049860]
+position = Vector2(-540, -120)
+scale = Vector2(1.2434161, 0.45974758)
+texture = ExtResource("5_1gdf3")
+
+[node name="CameraMarkers" type="Node2D" parent="Camera" unique_id=530741022]
+
+[node name="MarkerLeft" type="Marker2D" parent="Camera/CameraMarkers" unique_id=791312133]
+position = Vector2(-540, 0)
+
+[node name="MarkerRight" type="Marker2D" parent="Camera/CameraMarkers" unique_id=449060770]
+position = Vector2(540, 0)
 
 [connection signal="body_entered" from="door_1" to="." method="_on_door_1_body_entered"]
 [connection signal="body_entered" from="door_2" to="." method="_on_door_2_body_entered"]
