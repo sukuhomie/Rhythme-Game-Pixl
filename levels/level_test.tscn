@@ -277,9 +277,11 @@ shape = SubResource("RectangleShape2D_qkgs8")
 debug_color = Color(0.4977302, 0.58236706, 7.70092e-07, 0.41960785)
 
 [node name="PlayerCamera" type="Camera2D" parent="." unique_id=963438139]
+zoom = Vector2(3, 3)
 script = ExtResource("5_tt56a")
 
 [node name="Camera" type="Node2D" parent="." unique_id=858280167]
+visible = false
 
 [node name="CameraTransition" type="Node2D" parent="Camera" unique_id=1881972725]
 
