@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://caojnl642y115"
-path="res://.godot/imported/slime_purple.png-26dc5ddef235ce6a400e78e0d532b050.ctex"
+uid="uid://b3mej8qlg5d4s"
+path="res://.godot/imported/dungeon_.png-d3f9ebc76cc84c374b5952c4eaaa507c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/slime_purple.png"
-dest_files=["res://.godot/imported/slime_purple.png-26dc5ddef235ce6a400e78e0d532b050.ctex"]
+source_file="res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/dungeon_.png"
+dest_files=["res://.godot/imported/dungeon_.png-d3f9ebc76cc84c374b5952c4eaaa507c.ctex"]
 
 [params]
 

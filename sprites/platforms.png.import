@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gwms2w3nb4ck"
-path="res://.godot/imported/spritesheet_beat.png-6caa44c6982d60dc16ce68dfd1fedb4c.ctex"
+uid="uid://cud4jesw2ys0l"
+path="res://.godot/imported/platforms.png-fdcd4bebb7ecd5fd1592abe643f480f5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/spritesheet_beat.png"
-dest_files=["res://.godot/imported/spritesheet_beat.png-6caa44c6982d60dc16ce68dfd1fedb4c.ctex"]
+source_file="res://sprites/platforms.png"
+dest_files=["res://.godot/imported/platforms.png-fdcd4bebb7ecd5fd1592abe643f480f5.ctex"]
 
 [params]
 

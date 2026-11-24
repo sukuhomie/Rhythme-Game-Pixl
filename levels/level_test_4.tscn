@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://dofb1asvnky0x"]
 
 [ext_resource type="Script" uid="uid://bsxj0wpoh08ye" path="res://levels/level_test_4.gd" id="1_naajf"]
-[ext_resource type="Texture2D" uid="uid://c8qlnegv0qnro" path="res://assets/sprites/world_tileset.png" id="2_q1icp"]
+[ext_resource type="Texture2D" uid="uid://c8qlnegv0qnro" path="res://sprites/world_tileset.png" id="2_q1icp"]
 [ext_resource type="PackedScene" uid="uid://d3w2jgjvbuy8c" path="res://Player/player.tscn" id="3_1gdf3"]
 [ext_resource type="Script" uid="uid://du6ng2fo4yuru" path="res://Player/camera_follow.gd" id="4_q1icp"]
 [ext_resource type="Texture2D" uid="uid://c4kvhcvcngmwr" path="res://assets/black_square.png" id="5_1gdf3"]

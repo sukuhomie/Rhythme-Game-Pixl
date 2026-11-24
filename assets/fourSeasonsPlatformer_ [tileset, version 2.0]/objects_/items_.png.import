@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d4ddva7ld1xn7"
-path="res://.godot/imported/knight.png-7c67c83d34932624952797d9e971a644.ctex"
+uid="uid://cf7uaso5ursf0"
+path="res://.godot/imported/items_.png-bfddc28f84949284b7f046756b137d7f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/knight.png"
-dest_files=["res://.godot/imported/knight.png-7c67c83d34932624952797d9e971a644.ctex"]
+source_file="res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/objects_/items_.png"
+dest_files=["res://.godot/imported/items_.png-bfddc28f84949284b7f046756b137d7f.ctex"]
 
 [params]
 

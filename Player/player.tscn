@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d3w2jgjvbuy8c"]
 
 [ext_resource type="Script" uid="uid://dnunlio74dyp7" path="res://Player/player.gd" id="1_4ntmi"]
-[ext_resource type="Texture2D" uid="uid://d4ddva7ld1xn7" path="res://assets/sprites/knight.png" id="1_l8h54"]
+[ext_resource type="Texture2D" uid="uid://d4ddva7ld1xn7" path="res://sprites/knight.png" id="1_l8h54"]
 
 [sub_resource type="Animation" id="Animation_4ntmi"]
 length = 0.001
@@ -105,4 +105,5 @@ shape = SubResource("RectangleShape2D_qkgs8")
 
 [node name="ray" type="RayCast2D" parent="Ray_cast" unique_id=213637459]
 position = Vector2(0, -12)
+scale = Vector2(1, 2)
 target_position = Vector2(15, 0)

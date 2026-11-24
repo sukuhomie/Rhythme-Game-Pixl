@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c4jv61jkng0ti"]
 
 [ext_resource type="Script" uid="uid://ials13y1p8h7" path="res://mobs/mobs.gd" id="1_7uq7u"]
-[ext_resource type="Texture2D" uid="uid://bbvemb7dbf464" path="res://assets/sprites/slime_green.png" id="1_oi4f5"]
+[ext_resource type="Texture2D" uid="uid://bbvemb7dbf464" path="res://sprites/slime_green.png" id="1_oi4f5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qkgs8"]
 size = Vector2(16, 11)

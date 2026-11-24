@@ -56,9 +56,6 @@ func _physics_process(delta: float) -> void:
 		velocity.y = wall_slide
 		if Input.is_action_just_pressed("jump") and is_wall_jumping == false:
 			wall_logic()
-	
-	if Input.is_action_just_pressed("test"):
-		print(global_position)
 		
 
 

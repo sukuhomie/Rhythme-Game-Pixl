@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhrwd2u8oui51"
-path="res://.godot/imported/coin.png-c8309bf0f8fb5f3a7d1e96a4eb3f02ce.ctex"
+uid="uid://cj4dcg4eh0lfy"
+path="res://.godot/imported/autumn_.png-2bdd05baf9b45bb371db0ca326b95982.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/coin.png"
-dest_files=["res://.godot/imported/coin.png-c8309bf0f8fb5f3a7d1e96a4eb3f02ce.ctex"]
+source_file="res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/autumn_.png"
+dest_files=["res://.godot/imported/autumn_.png-2bdd05baf9b45bb371db0ca326b95982.ctex"]
 
 [params]
 

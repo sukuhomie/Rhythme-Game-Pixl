@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cqr1gp7y6mox8"]
+
+[ext_resource type="Script" uid="uid://bdqacyyygtdxf" path="res://menu.gd" id="1_lti8b"]
+
+[node name="Menu" type="Node2D" unique_id=529120890]
+script = ExtResource("1_lti8b")
+
+[node name="Start_Button" type="Button" parent="." unique_id=949095748]
+offset_left = 485.0
+offset_top = 349.0
+offset_right = 629.0
+offset_bottom = 380.0
+text = "Launch Game"
+
+[node name="Music_Button" type="Button" parent="." unique_id=103618611]
+offset_left = 484.0
+offset_top = 388.0
+offset_right = 632.0
+offset_bottom = 422.0
+text = "Play Music"
+
+[node name="Label" type="Label" parent="." unique_id=789714371]
+offset_left = 500.0
+offset_top = 281.0
+offset_right = 1020.0
+offset_bottom = 343.0
+text = "Nom du jeux"
+
+[connection signal="pressed" from="Start_Button" to="." method="_on_start_button_pressed"]
