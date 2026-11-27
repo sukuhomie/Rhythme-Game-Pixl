@@ -13,10 +13,13 @@ or the art actually
 i dont like ai, so even tho we used already made music/asset packs we might change some of them but no ai will be used for that!
 
 
-There is three branches: 
+# There is three branches: 
 main (gonna have files when we start merging the two games)
+
 rhythm game side(my side! where i do the music stuff!)
+
 platformer-side (toilarky side where he does the platforiming stuff (hes better than me on that)
+
 
 so download for demos/playable test might not be in the main branch instantly but im def putting the rhhythm game only in the rhythm branch.
 
@@ -26,7 +29,7 @@ Last update: 20/11/2026
 
 
 
-Credits:
+# Credits:
 
 Heavily inspired by: https://store.steampowered.com/app/1374860/Nocturne/
 

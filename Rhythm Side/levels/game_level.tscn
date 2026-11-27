@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://b8f1ign6hpicr"]
+
+[ext_resource type="PackedScene" uid="uid://dfdglmltorqae" path="res://objects/key_listener.tscn" id="1_h3xak"]
+[ext_resource type="PackedScene" uid="uid://dpc13ucm0i8fg" path="res://levels/game_ui.tscn" id="2_l1p8s"]
+[ext_resource type="PackedScene" uid="uid://coqj034dvvbeu" path="res://objects/level_editor.tscn" id="4_1wrej"]
+[ext_resource type="PackedScene" uid="uid://ca81mv62frm37" path="res://levels/end_screen.tscn" id="4_n0b0m"]
+[ext_resource type="PackedScene" uid="uid://u4mlwpokql0s" path="res://objects/Health_Bar.tscn" id="5_2i5ty"]
+
+[sub_resource type="Environment" id="Environment_i5mjo"]
+background_mode = 3
+glow_enabled = true
+
+[node name="GameLevel" type="Node2D" unique_id=1829051833]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1049425727]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=2004282574]
+scale = Vector2(0.635, 0.635)
+
+[node name="KeyListener" parent="." unique_id=1702992878 instance=ExtResource("1_h3xak")]
+position = Vector2(-120, 280)
+scale = Vector2(3, 3)
+key_name = "button_S"
+
+[node name="KeyListener2" parent="." unique_id=1785236078 instance=ExtResource("1_h3xak")]
+position = Vector2(-40, 280)
+scale = Vector2(3, 3)
+frame = 1
+key_name = "button_D"
+
+[node name="KeyListener3" parent="." unique_id=744879174 instance=ExtResource("1_h3xak")]
+position = Vector2(40, 280)
+scale = Vector2(3, 3)
+frame = 2
+key_name = "button_J"
+
+[node name="KeyListener4" parent="." unique_id=1915344341 instance=ExtResource("1_h3xak")]
+position = Vector2(120, 280)
+scale = Vector2(3, 3)
+frame = 3
+key_name = "button_K"
+
+[node name="GameUI" parent="." unique_id=1712827683 instance=ExtResource("2_l1p8s")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1704851028]
+environment = SubResource("Environment_i5mjo")
+
+[node name="LevelEditor" parent="." unique_id=1222552037 instance=ExtResource("4_1wrej")]
+
+[node name="EndScreen" parent="." unique_id=824915067 instance=ExtResource("4_n0b0m")]
+
+[node name="Heart" parent="." unique_id=1039746734 instance=ExtResource("5_2i5ty")]
+position = Vector2(338, 241)
+scale = Vector2(3, 3)

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dmopjloqite8i"
+path="res://.godot/imported/kasane teto built it all from an empty room_MixDown.wav-9563e3911ffb6a6f9cd2742851e92529.sample"
+
+[deps]
+
+source_file="res://Rhythm Side/music/kasane teto built it all from an empty room_MixDown.wav"
+dest_files=["res://.godot/imported/kasane teto built it all from an empty room_MixDown.wav-9563e3911ffb6a6f9cd2742851e92529.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

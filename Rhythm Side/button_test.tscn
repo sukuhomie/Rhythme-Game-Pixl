@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://bxhhx1mpu0bgx"]
+
+[ext_resource type="Script" uid="uid://nblvcro1gulh" path="res://Rhythm Side/button.gd" id="1_3w7xn"]
+[ext_resource type="FontFile" uid="uid://b3ecvthyla3bu" path="res://Rhythm Side/art/undertale-deltarune-extended-fixed.otf" id="1_oxjxj"]
+[ext_resource type="FontFile" uid="uid://dg2gp5k315oyv" path="res://Rhythm Side/art/deltarune.ttf" id="2_oxjxj"]
+[ext_resource type="Script" uid="uid://bsyotd83i0dto" path="res://Rhythm Side/leave.gd" id="4_lv1yj"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_4w4gr"]
+font = ExtResource("1_oxjxj")
+font_size = 72
+outline_size = 18
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Node2D" type="Node2D" unique_id=602061918]
+
+[node name="Label" type="Label" parent="." unique_id=1695506950]
+offset_left = 185.0
+offset_top = 79.0
+offset_right = 953.0
+offset_bottom = 223.0
+offset_transform_scale = Vector2(6.03, 6.03)
+text = "Choose Your Song"
+label_settings = SubResource("LabelSettings_4w4gr")
+metadata/_edit_use_anchors_ = true
+
+[node name="tung_tung" type="Button" parent="." unique_id=1247478902]
+offset_left = 216.0
+offset_top = 260.0
+offset_right = 452.22998
+offset_bottom = 321.0
+offset_transform_enabled = true
+theme_override_fonts/font = ExtResource("2_oxjxj")
+theme_override_font_sizes/font_size = 26
+text = "Gaster's theme"
+script = ExtResource("1_3w7xn")
+metadata/_edit_use_anchors_ = true
+
+[node name="beat" type="Button" parent="." unique_id=98922001]
+offset_left = 472.0
+offset_top = 260.0
+offset_right = 687.78
+offset_bottom = 321.0
+offset_transform_enabled = true
+theme_override_fonts/font = ExtResource("2_oxjxj")
+theme_override_font_sizes/font_size = 26
+text = "beat"
+script = ExtResource("1_3w7xn")
+metadata/_edit_use_anchors_ = true
+
+[node name="RHYTHM_HELL" type="Button" parent="." unique_id=1824267180]
+offset_left = 703.0
+offset_top = 260.0
+offset_right = 949.25
+offset_bottom = 321.0
+theme_override_fonts/font = ExtResource("1_oxjxj")
+theme_override_font_sizes/font_size = 26
+text = "original song
+"
+script = ExtResource("1_3w7xn")
+metadata/_edit_use_anchors_ = true
+
+[node name="leave" type="Button" parent="." unique_id=1922083074]
+offset_left = 498.0
+offset_top = 369.0
+offset_right = 663.79
+offset_bottom = 430.0
+theme_override_colors/font_color = Color(1, 0.27398866, 0.21327004, 1)
+theme_override_colors/font_hover_color = Color(0.7943986, 3.2247603e-06, 9.62615e-07, 1)
+theme_override_colors/icon_pressed_color = Color(0.099985994, 0.099985994, 0.099985994, 1)
+theme_override_colors/icon_hover_color = Color(0.14767182, 0.14767179, 0.14767179, 1)
+theme_override_fonts/font = ExtResource("1_oxjxj")
+theme_override_font_sizes/font_size = 26
+text = "Leave"
+script = ExtResource("4_lv1yj")
+
+[connection signal="pressed" from="tung_tung" to="." method="_on_tung_tung_pressed"]
+[connection signal="pressed" from="beat" to="beat" method="_on_pressed"]
+[connection signal="pressed" from="RHYTHM_HELL" to="RHYTHM_HELL" method="_on_pressed"]
+[connection signal="pressed" from="leave" to="leave" method="_on_pressed"]
