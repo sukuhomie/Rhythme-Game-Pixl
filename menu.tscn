@@ -2,21 +2,15 @@
 
 [ext_resource type="Script" uid="uid://bdqacyyygtdxf" path="res://menu.gd" id="1_lti8b"]
 [ext_resource type="FontFile" uid="uid://dg2gp5k315oyv" path="res://Rhythm Side/art/deltarune.ttf" id="2_ouk20"]
-<<<<<<< Updated upstream
-=======
 [ext_resource type="Texture2D" uid="uid://d4ddva7ld1xn7" path="res://sprites/knight.png" id="3_mae5d"]
-[ext_resource type="Texture2D" uid="uid://c3d6628kellfh" path="res://sprites/Buttons/button_normal.png" id="4_ecwwl"]
-[ext_resource type="Texture2D" uid="uid://ebmlixjpw176" path="res://sprites/Buttons/button_pressed.png" id="5_kk3ma"]
-[ext_resource type="Texture2D" uid="uid://tvguuuentd8q" path="res://sprites/Buttons/button_hover.png" id="6_nrnbx"]
+[ext_resource type="Texture2D" uid="uid://c1oibe681b4xc" path="res://assets/button/button_normal.png" id="4_ecwwl"]
+[ext_resource type="Texture2D" uid="uid://durgthrg167nm" path="res://assets/button/button_pressed.png" id="5_kk3ma"]
+[ext_resource type="Texture2D" uid="uid://17ttlht2qjek" path="res://assets/button/button_hover.png" id="6_nrnbx"]
 [ext_resource type="FontFile" uid="uid://b3ecvthyla3bu" path="res://Rhythm Side/art/undertale-deltarune-extended-fixed.otf" id="7_iqepy"]
->>>>>>> Stashed changes
 
 [sub_resource type="LabelSettings" id="LabelSettings_juh1a"]
 font = ExtResource("2_ouk20")
 font_size = 64
-<<<<<<< Updated upstream
-outline_size = 4
-=======
 outline_size = 10
 outline_color = Color(0, 0, 0, 1)
 
@@ -30,190 +24,129 @@ _data = {
 
 [sub_resource type="LabelSettings" id="LabelSettings_h58tq"]
 font = ExtResource("7_iqepy")
-font_size = 25
-outline_size = 5
-outline_color = Color(0, 0, 0, 1)
+font_size = 32
 
 [sub_resource type="LabelSettings" id="LabelSettings_h1wq0"]
 font = ExtResource("7_iqepy")
-font_size = 21
-outline_size = 5
-outline_color = Color(0, 0, 0, 1)
-
-[sub_resource type="LabelSettings" id="LabelSettings_dwrpx"]
-font = ExtResource("7_iqepy")
-font_size = 25
+font_size = 32
 font_color = Color(1, 0, 0, 1)
-outline_size = 5
->>>>>>> Stashed changes
-outline_color = Color(0, 0, 0, 1)
 
 [node name="Menu" type="Node2D" unique_id=529120890]
 script = ExtResource("1_lti8b")
 
-<<<<<<< Updated upstream
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1592253658]
-
-[node name="Label" type="Label" parent="." unique_id=789714371]
-offset_left = -333.0
-offset_top = -262.0
-offset_right = 311.0
-offset_bottom = -63.0
-=======
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1242645580]
 
 [node name="Label" type="Label" parent="CanvasLayer" unique_id=789714371]
-anchors_preset = -1
-anchor_left = 0.32200003
-anchor_top = 0.317
-anchor_right = 0.32200003
-anchor_bottom = 0.317
-offset_left = -321.94403
-offset_top = -126.416
-offset_right = 322.05597
-offset_bottom = 72.584
->>>>>>> Stashed changes
+offset_left = 50.0
+offset_top = 47.0
+offset_right = 694.0
+offset_bottom = 246.0
 text = "Knight of the Melody"
 label_settings = SubResource("LabelSettings_juh1a")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-<<<<<<< Updated upstream
-[node name="Start_Button" type="Button" parent="." unique_id=949095748]
-offset_left = -68.0
-offset_top = 54.0
-offset_right = 82.0
-offset_bottom = 86.0
-text = "Launch Game"
-
-[node name="Music_Button" type="Button" parent="." unique_id=103618611]
-offset_left = -77.0
-offset_top = 107.0
-offset_right = 71.0
-offset_bottom = 141.0
-text = "Play Music"
-
-[node name="Quit_Game" type="Button" parent="." unique_id=1980025885]
-offset_left = -75.0
-offset_top = 147.0
-offset_right = 70.0
-offset_bottom = 187.0
-text = "Quit Game :/"
-
-[node name="Credit_Button" type="Button" parent="." unique_id=30979353]
-offset_right = 8.0
-offset_bottom = 8.0
-
-[connection signal="pressed" from="Start_Button" to="." method="_on_start_button_pressed"]
-[connection signal="pressed" from="Music_Button" to="." method="_on_music_button_pressed"]
-[connection signal="pressed" from="Quit_Game" to="." method="_on_quit_game_pressed"]
-=======
 [node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasLayer" unique_id=1661597215]
 root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_ytr4m")
 
 [node name="Sprite2D" type="Sprite2D" parent="CanvasLayer" unique_id=768207761]
 texture_filter = 1
-position = Vector2(911, 460)
+position = Vector2(911.00006, 381.00003)
 rotation = -3.1415927
 scale = Vector2(10, -10)
 texture = ExtResource("3_mae5d")
 hframes = 10
 vframes = 7
 
-[node name="Start" type="TextureButton" parent="." unique_id=1307881425]
+[node name="start" type="TextureButton" parent="CanvasLayer" unique_id=352131501]
 texture_filter = 1
-offset_left = 39.0
-offset_top = 264.0
-offset_right = 237.0
-offset_bottom = 343.0
+anchors_preset = -1
+anchor_right = 0.017
+offset_left = 31.0
+offset_top = 235.0
+offset_right = 314.416
+offset_bottom = 339.0
 texture_normal = ExtResource("4_ecwwl")
 texture_pressed = ExtResource("5_kk3ma")
 texture_hover = ExtResource("6_nrnbx")
 stretch_mode = 0
 
-[node name="Label" type="Label" parent="Start" unique_id=1413362847]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.098000005
-anchor_bottom = 0.14600001
-offset_left = 60.0
-offset_top = 15.0
-offset_right = 124.596
-offset_bottom = 54.466
+[node name="Label" type="Label" parent="CanvasLayer/start" unique_id=342298189]
+layout_mode = 0
+offset_left = 105.0
+offset_top = 21.0
+offset_right = 212.0
+offset_bottom = 86.0
 text = "Start"
 label_settings = SubResource("LabelSettings_h58tq")
 
-[node name="Music" type="TextureButton" parent="." unique_id=728554482]
+[node name="music" type="TextureButton" parent="CanvasLayer" unique_id=2016756978]
 texture_filter = 1
-offset_left = 39.0
-offset_top = 338.0
-offset_right = 237.0
-offset_bottom = 417.0
+anchors_preset = -1
+anchor_right = 0.017
+offset_left = 31.0
+offset_top = 330.0
+offset_right = 314.416
+offset_bottom = 434.0
 texture_normal = ExtResource("4_ecwwl")
 texture_pressed = ExtResource("5_kk3ma")
 texture_hover = ExtResource("6_nrnbx")
 stretch_mode = 0
 
-[node name="Label" type="Label" parent="Music" unique_id=679039971]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.098000005
-anchor_bottom = 0.14600001
-offset_left = 32.0
-offset_top = 18.0
-offset_right = 179.596
-offset_bottom = 57.466
+[node name="Label" type="Label" parent="CanvasLayer/music" unique_id=1933568967]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 21.0
+offset_right = 264.0
+offset_bottom = 86.0
 text = "Play Music"
-label_settings = SubResource("LabelSettings_h1wq0")
+label_settings = SubResource("LabelSettings_h58tq")
 
-[node name="Credits" type="TextureButton" parent="." unique_id=319226205]
+[node name="credits" type="TextureButton" parent="CanvasLayer" unique_id=1302696605]
 texture_filter = 1
-offset_left = 39.0
-offset_top = 412.0
-offset_right = 237.0
-offset_bottom = 491.0
+anchors_preset = -1
+anchor_right = 0.017
+offset_left = 31.0
+offset_top = 422.0
+offset_right = 314.416
+offset_bottom = 526.0
 texture_normal = ExtResource("4_ecwwl")
 texture_pressed = ExtResource("5_kk3ma")
 texture_hover = ExtResource("6_nrnbx")
 stretch_mode = 0
 
-[node name="Label" type="Label" parent="Credits" unique_id=1419722655]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.098000005
-anchor_bottom = 0.14600001
-offset_left = 45.0
-offset_top = 14.0
-offset_right = 142.596
-offset_bottom = 53.466
+[node name="Label" type="Label" parent="CanvasLayer/credits" unique_id=1455889875]
+layout_mode = 0
+offset_left = 87.0
+offset_top = 21.0
+offset_right = 236.0
+offset_bottom = 86.0
 text = "Credits"
 label_settings = SubResource("LabelSettings_h58tq")
 
-[node name="Exit" type="TextureButton" parent="." unique_id=333919587]
+[node name="exit" type="TextureButton" parent="CanvasLayer" unique_id=236437526]
 texture_filter = 1
-offset_left = 38.0
-offset_top = 481.0
-offset_right = 236.0
-offset_bottom = 560.0
+anchors_preset = -1
+anchor_right = 0.017
+offset_left = 31.0
+offset_top = 518.0
+offset_right = 314.416
+offset_bottom = 622.0
 texture_normal = ExtResource("4_ecwwl")
 texture_pressed = ExtResource("5_kk3ma")
 texture_hover = ExtResource("6_nrnbx")
 stretch_mode = 0
 
-[node name="Label" type="Label" parent="Exit" unique_id=1428547761]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 0.098000005
-anchor_bottom = 0.14600001
-offset_left = 69.0
-offset_top = 14.0
-offset_right = 133.596
-offset_bottom = 53.466
+[node name="Label" type="Label" parent="CanvasLayer/exit" unique_id=1987431893]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 21.0
+offset_right = 219.0
+offset_bottom = 86.0
 text = "Exit"
-label_settings = SubResource("LabelSettings_dwrpx")
+label_settings = SubResource("LabelSettings_h1wq0")
 
-[connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
-[connection signal="pressed" from="Music" to="." method="_on_music_pressed"]
-[connection signal="pressed" from="Exit" to="." method="_on_exit_pressed"]
->>>>>>> Stashed changes
+[connection signal="pressed" from="CanvasLayer/start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="CanvasLayer/music" to="." method="_on_music_pressed"]
+[connection signal="pressed" from="CanvasLayer/exit" to="." method="_on_exit_pressed"]

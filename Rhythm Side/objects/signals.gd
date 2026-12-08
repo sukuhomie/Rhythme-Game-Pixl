@@ -9,14 +9,10 @@ signal CreateFallingKey(button_name: String)
 signal KeyListenerPress(button_name: String, array_num: int)
 
 signal TookDamage()
-signal Started()
-<<<<<<< Updated upstream
-=======
 signal GhostTapping()
-
+signal Started()
 
 var can_take_damage = true
->>>>>>> Stashed changes
 
 var level: String = ""
 
