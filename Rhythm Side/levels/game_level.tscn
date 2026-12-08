@@ -1,10 +1,35 @@
 [gd_scene format=3 uid="uid://b8f1ign6hpicr"]
 
+<<<<<<< Updated upstream
 [ext_resource type="PackedScene" uid="uid://dfdglmltorqae" path="res://objects/key_listener.tscn" id="1_h3xak"]
 [ext_resource type="PackedScene" uid="uid://dpc13ucm0i8fg" path="res://levels/game_ui.tscn" id="2_l1p8s"]
 [ext_resource type="PackedScene" uid="uid://coqj034dvvbeu" path="res://objects/level_editor.tscn" id="4_1wrej"]
 [ext_resource type="PackedScene" uid="uid://ca81mv62frm37" path="res://levels/end_screen.tscn" id="4_n0b0m"]
 [ext_resource type="PackedScene" uid="uid://u4mlwpokql0s" path="res://objects/Health_Bar.tscn" id="5_2i5ty"]
+=======
+[ext_resource type="PackedScene" uid="uid://dfdglmltorqae" path="res://Rhythm Side/objects/key_listener.tscn" id="1_h3xak"]
+[ext_resource type="FontFile" uid="uid://b3ecvthyla3bu" path="res://Rhythm Side/art/undertale-deltarune-extended-fixed.otf" id="2_icwte"]
+[ext_resource type="PackedScene" uid="uid://dpc13ucm0i8fg" path="res://Rhythm Side/levels/game_ui.tscn" id="2_l1p8s"]
+[ext_resource type="PackedScene" uid="uid://coqj034dvvbeu" path="res://Rhythm Side/objects/level_editor.tscn" id="4_1wrej"]
+[ext_resource type="PackedScene" uid="uid://ca81mv62frm37" path="res://Rhythm Side/levels/end_screen.tscn" id="4_n0b0m"]
+[ext_resource type="PackedScene" uid="uid://u4mlwpokql0s" path="res://Rhythm Side/objects/Health_Bar.tscn" id="5_2i5ty"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_h58tq"]
+font = ExtResource("2_icwte")
+font_size = 26
+
+[sub_resource type="LabelSettings" id="LabelSettings_tgalr"]
+font = ExtResource("2_icwte")
+font_size = 24
+
+[sub_resource type="LabelSettings" id="LabelSettings_yytxg"]
+font = ExtResource("2_icwte")
+font_size = 26
+
+[sub_resource type="LabelSettings" id="LabelSettings_itnu1"]
+font = ExtResource("2_icwte")
+font_size = 32
+>>>>>>> Stashed changes
 
 [sub_resource type="Environment" id="Environment_i5mjo"]
 background_mode = 3
@@ -22,24 +47,72 @@ position = Vector2(-120, 280)
 scale = Vector2(3, 3)
 key_name = "button_S"
 
+<<<<<<< Updated upstream
+=======
+[node name="S" type="Label" parent="KeyListener" unique_id=366083302]
+offset_left = -0.99998474
+offset_top = 3.3333282
+offset_right = 16.000015
+offset_bottom = 61.1111
+scale = Vector2(0.3, 0.3)
+text = "S"
+label_settings = SubResource("LabelSettings_h58tq")
+
+>>>>>>> Stashed changes
 [node name="KeyListener2" parent="." unique_id=1785236078 instance=ExtResource("1_h3xak")]
 position = Vector2(-40, 280)
 scale = Vector2(3, 3)
 frame = 1
 key_name = "button_D"
 
+<<<<<<< Updated upstream
+=======
+[node name="D" type="Label" parent="KeyListener2" unique_id=253028725]
+offset_left = -2.333313
+offset_top = 3.6666718
+offset_right = 14.666687
+offset_bottom = 61.444443
+scale = Vector2(0.3, 0.3)
+text = "D"
+label_settings = SubResource("LabelSettings_tgalr")
+
+>>>>>>> Stashed changes
 [node name="KeyListener3" parent="." unique_id=744879174 instance=ExtResource("1_h3xak")]
 position = Vector2(40, 280)
 scale = Vector2(3, 3)
 frame = 2
 key_name = "button_J"
 
+<<<<<<< Updated upstream
+=======
+[node name="J" type="Label" parent="KeyListener3" unique_id=1581242122]
+offset_left = -2.3333073
+offset_top = 3.3333282
+offset_right = 40.666695
+offset_bottom = 132.33333
+scale = Vector2(0.3, 0.3)
+text = "J"
+label_settings = SubResource("LabelSettings_yytxg")
+
+>>>>>>> Stashed changes
 [node name="KeyListener4" parent="." unique_id=1915344341 instance=ExtResource("1_h3xak")]
 position = Vector2(120, 280)
 scale = Vector2(3, 3)
 frame = 3
 key_name = "button_K"
 
+<<<<<<< Updated upstream
+=======
+[node name="K" type="Label" parent="KeyListener4" unique_id=1657873517]
+offset_left = -3.9999847
+offset_top = 0.33332825
+offset_right = 39.000015
+offset_bottom = 129.33333
+scale = Vector2(0.3, 0.3)
+text = "K"
+label_settings = SubResource("LabelSettings_itnu1")
+
+>>>>>>> Stashed changes
 [node name="GameUI" parent="." unique_id=1712827683 instance=ExtResource("2_l1p8s")]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1704851028]

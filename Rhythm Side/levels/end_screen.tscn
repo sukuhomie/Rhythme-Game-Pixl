@@ -62,16 +62,26 @@ text = "Main Menu"
 script = ExtResource("4_py7gb")
 
 [node name="you won" type="Label" parent="CanvasLayer" unique_id=1042902165]
+<<<<<<< Updated upstream
 offset_left = 315.0
 offset_top = 59.0
 offset_right = 786.0
+=======
+offset_left = 323.0
+offset_top = 59.0
+offset_right = 794.0
+>>>>>>> Stashed changes
 offset_bottom = 149.0
 theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 17
 theme_override_fonts/font = ExtResource("1_lwpct")
 theme_override_font_sizes/font_size = 59
+<<<<<<< Updated upstream
 text = "gg fricking ez"
+=======
+text = "You lost..."
+>>>>>>> Stashed changes
 horizontal_alignment = 1
 vertical_alignment = 1
 

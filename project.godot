@@ -25,10 +25,13 @@ Signals="*uid://bklxndrtmll3c"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+<<<<<<< Updated upstream
 [dotnet]
 
 project/assembly_name="rytme-game"
 
+=======
+>>>>>>> Stashed changes
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")

@@ -48,6 +48,10 @@ func _process(delta):
 				st_inst.global_position = global_position + Vector2(0, -20)
 				Signals.ResetCombo.emit()
 				Signals.TookDamage.emit()
+<<<<<<< Updated upstream
+=======
+				Signals.GhostTapping.emit()
+>>>>>>> Stashed changes
 				
 			# If key is pressed, pop from the queue and calculate distance from critical point
 			if Input.is_action_just_pressed(key_name):
@@ -80,6 +84,10 @@ func _process(delta):
 						press_score_text = "MISS"
 						Signals.ResetCombo.emit()
 						Signals.TookDamage.emit()
+<<<<<<< Updated upstream
+=======
+						Signals.GhostTapping.emit()
+>>>>>>> Stashed changes
 						
 				
 				key_to_pop.queue_free()
