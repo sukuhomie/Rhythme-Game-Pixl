@@ -29,6 +29,8 @@ func _ready():
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
 
+	if Signals.Is_Alive == false:
+		visible = false
 	
 	if Signals.Is_Alive == true:
 		if Input.is_action_just_pressed(key_name):

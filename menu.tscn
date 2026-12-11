@@ -3,10 +3,21 @@
 [ext_resource type="Script" uid="uid://bdqacyyygtdxf" path="res://menu.gd" id="1_lti8b"]
 [ext_resource type="FontFile" uid="uid://dg2gp5k315oyv" path="res://Rhythm Side/art/deltarune.ttf" id="2_ouk20"]
 [ext_resource type="Texture2D" uid="uid://d4ddva7ld1xn7" path="res://sprites/knight.png" id="3_mae5d"]
+<<<<<<< Updated upstream
+=======
+<<<<<<< Updated upstream
+=======
+>>>>>>> Stashed changes
 [ext_resource type="Texture2D" uid="uid://c1oibe681b4xc" path="res://assets/button/button_normal.png" id="4_ecwwl"]
 [ext_resource type="Texture2D" uid="uid://durgthrg167nm" path="res://assets/button/button_pressed.png" id="5_kk3ma"]
 [ext_resource type="Texture2D" uid="uid://17ttlht2qjek" path="res://assets/button/button_hover.png" id="6_nrnbx"]
 [ext_resource type="FontFile" uid="uid://b3ecvthyla3bu" path="res://Rhythm Side/art/undertale-deltarune-extended-fixed.otf" id="7_iqepy"]
+<<<<<<< Updated upstream
+=======
+[ext_resource type="AudioStream" uid="uid://d2py2nqqiwxqh" path="res://Rhythm Side/music/holy peak trustp.wav" id="8_kk3ma"]
+[ext_resource type="Script" uid="uid://gj0xgqv3m2ul" path="res://audio_stream_player_2d.gd" id="9_nrnbx"]
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 
 [sub_resource type="LabelSettings" id="LabelSettings_juh1a"]
 font = ExtResource("2_ouk20")
@@ -59,6 +70,14 @@ texture = ExtResource("3_mae5d")
 hframes = 10
 vframes = 7
 
+<<<<<<< Updated upstream
+=======
+<<<<<<< Updated upstream
+[connection signal="pressed" from="CanvasLayer/Start_Button" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Music_Button" to="." method="_on_music_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Quit_Game" to="." method="_on_quit_game_pressed"]
+=======
+>>>>>>> Stashed changes
 [node name="start" type="TextureButton" parent="CanvasLayer" unique_id=352131501]
 texture_filter = 1
 anchors_preset = -1
@@ -147,6 +166,19 @@ offset_bottom = 86.0
 text = "Exit"
 label_settings = SubResource("LabelSettings_h1wq0")
 
+<<<<<<< Updated upstream
 [connection signal="pressed" from="CanvasLayer/start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="CanvasLayer/music" to="." method="_on_music_pressed"]
 [connection signal="pressed" from="CanvasLayer/exit" to="." method="_on_exit_pressed"]
+=======
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1362235218]
+stream = ExtResource("8_kk3ma")
+autoplay = true
+script = ExtResource("9_nrnbx")
+
+[connection signal="pressed" from="CanvasLayer/start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="CanvasLayer/music" to="." method="_on_music_pressed"]
+[connection signal="pressed" from="CanvasLayer/exit" to="." method="_on_exit_pressed"]
+[connection signal="finished" from="AudioStreamPlayer2D" to="AudioStreamPlayer2D" method="_on_finished"]
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
