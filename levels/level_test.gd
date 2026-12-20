@@ -1,5 +1,8 @@
 extends Node2D
 
+@onready var mobs: CharacterBody2D = $mobs
+
+
 @onready var player: Node2D = $Player
 @onready var door_1: Marker2D = $SpawnPoint/Marker1
 @onready var door_2: Marker2D = $SpawnPoint/Marker2

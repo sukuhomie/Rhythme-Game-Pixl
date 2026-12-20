@@ -18,6 +18,36 @@ tracks/0/keys = {
 "values": [1]
 }
 
+[sub_resource type="Animation" id="Animation_fhl08"]
+resource_name = "dash"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [18]
+}
+
+[sub_resource type="Animation" id="Animation_vtle1"]
+resource_name = "fall"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [16]
+}
+
 [sub_resource type="Animation" id="Animation_btcbx"]
 resource_name = "idle"
 length = 0.4
@@ -34,6 +64,9 @@ tracks/0/keys = {
 "update": 1,
 "values": [0, 1, 2, 3]
 }
+
+[sub_resource type="Animation" id="Animation_od3ui"]
+resource_name = "jump"
 
 [sub_resource type="Animation" id="Animation_gwnis"]
 resource_name = "move"
@@ -72,7 +105,10 @@ tracks/0/keys = {
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_gwnis"]
 _data = {
 &"RESET": SubResource("Animation_4ntmi"),
+&"dash": SubResource("Animation_fhl08"),
+&"fall": SubResource("Animation_vtle1"),
 &"idle": SubResource("Animation_btcbx"),
+&"jump": SubResource("Animation_od3ui"),
 &"move": SubResource("Animation_gwnis"),
 &"sprint": SubResource("Animation_k53q1")
 }
@@ -101,9 +137,7 @@ visibility_layer = 3
 position = Vector2(0, -12.25)
 shape = SubResource("RectangleShape2D_qkgs8")
 
-[node name="Ray_cast" type="Node2D" parent="." unique_id=1407782309]
-
-[node name="ray" type="RayCast2D" parent="Ray_cast" unique_id=213637459]
+[node name="ray" type="RayCast2D" parent="." unique_id=213637459]
 position = Vector2(0, -12)
 scale = Vector2(1, 2)
 target_position = Vector2(15, 0)

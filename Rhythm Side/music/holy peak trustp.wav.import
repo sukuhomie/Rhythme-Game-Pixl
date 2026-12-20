@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d2py2nqqiwxqh"
+path="res://.godot/imported/holy peak trustp.wav-0b43c7e21bab78777445c2f57ede6dd6.sample"
+
+[deps]
+
+source_file="res://Rhythm Side/music/holy peak trustp.wav"
+dest_files=["res://.godot/imported/holy peak trustp.wav-0b43c7e21bab78777445c2f57ede6dd6.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,5 +1,13 @@
 extends Node2D
 
+@onready var mob_test: CharacterBody2D = $mobs
+var dist_mob_test = 100
+
+var door1: String = "res://levels/level_test_3.tscn"
+var door2: String = "res://levels/level_test_2.tscn"
+
+#==============================================================================#
+
 @onready var player: Node2D = $Player
 @onready var door_1: Marker2D = $SpawnPoint/Marker1
 @onready var door_2: Marker2D = $SpawnPoint/Marker2
@@ -14,12 +22,19 @@ func _ready() -> void:
 	await get_tree().create_timer(0.5).timeout
 	change_scene_ok = true
 
+func _process(_delta: float) -> void:
+	dist_mob_test = player.global_position.distance_to(mob_test.global_position)
+	
+	if dist_mob_test <= 20 :
+		pass # <--- Démarer fight du mob "test"
+		print("fight !")
+
 func _on_door_1_body_entered(body: Node2D) -> void:
 	if body.is_in_group("player") and change_scene_ok == true:
 		Global.entry_door = "door_1"
-		get_tree().change_scene_to_file("res://levels/level_test_3.tscn")
+		get_tree().change_scene_to_file(door1)
 
 func _on_door_2_body_entered(body: Node2D) -> void:
 	if body.is_in_group("player") and change_scene_ok == true:
 		Global.entry_door = "door_2"
-		get_tree().change_scene_to_file("res://levels/level_test_2.tscn")
+		get_tree().change_scene_to_file(door1)

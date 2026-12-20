@@ -3,6 +3,10 @@
 [ext_resource type="Script" uid="uid://bdqacyyygtdxf" path="res://menu.gd" id="1_lti8b"]
 [ext_resource type="FontFile" uid="uid://dg2gp5k315oyv" path="res://Rhythm Side/art/deltarune.ttf" id="2_ouk20"]
 [ext_resource type="Texture2D" uid="uid://d4ddva7ld1xn7" path="res://sprites/knight.png" id="3_mae5d"]
+[ext_resource type="Texture2D" uid="uid://c1oibe681b4xc" path="res://assets/button/button_normal.png" id="4_ecwwl"]
+[ext_resource type="Texture2D" uid="uid://durgthrg167nm" path="res://assets/button/button_pressed.png" id="5_kk3ma"]
+[ext_resource type="Texture2D" uid="uid://17ttlht2qjek" path="res://assets/button/button_hover.png" id="6_nrnbx"]
+[ext_resource type="FontFile" uid="uid://b3ecvthyla3bu" path="res://Rhythm Side/art/undertale-deltarune-extended-fixed.otf" id="7_iqepy"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_juh1a"]
 font = ExtResource("2_ouk20")
@@ -10,13 +14,50 @@ font_size = 64
 outline_size = 10
 outline_color = Color(0, 0, 0, 1)
 
-[sub_resource type="Animation" id="Animation_4hy44"]
-resource_name = "Menu"
+[sub_resource type="LabelSettings" id="LabelSettings_h58tq"]
+font = ExtResource("7_iqepy")
+font_size = 32
 
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_ytr4m"]
-_data = {
-&"Menu": SubResource("Animation_4hy44")
-}
+[sub_resource type="LabelSettings" id="LabelSettings_h1wq0"]
+font = ExtResource("7_iqepy")
+font_size = 32
+font_color = Color(1, 0, 0, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ecwwl"]
+atlas = ExtResource("3_mae5d")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kk3ma"]
+atlas = ExtResource("3_mae5d")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nrnbx"]
+atlas = ExtResource("3_mae5d")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iqepy"]
+atlas = ExtResource("3_mae5d")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dgfsc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ecwwl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kk3ma")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nrnbx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iqepy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="Menu" type="Node2D" unique_id=529120890]
 script = ExtResource("1_lti8b")
@@ -24,63 +65,114 @@ script = ExtResource("1_lti8b")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1242645580]
 
 [node name="Label" type="Label" parent="CanvasLayer" unique_id=789714371]
-offset_left = 49.0
-offset_top = 165.0
-offset_right = 693.0
-offset_bottom = 364.0
+offset_left = 50.0
+offset_top = 47.0
+offset_right = 694.0
+offset_bottom = 246.0
 text = "Knight of the Melody"
 label_settings = SubResource("LabelSettings_juh1a")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Start_Button" type="Button" parent="CanvasLayer" unique_id=949095748]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -526.0
-offset_top = -5.0
-offset_right = -326.0
-offset_bottom = 40.0
-grow_horizontal = 2
-grow_vertical = 2
-text = "Launch Game"
-
-[node name="Music_Button" type="Button" parent="CanvasLayer" unique_id=103618611]
-offset_left = 50.0
-offset_top = 374.0
-offset_right = 250.0
-offset_bottom = 419.0
-text = "Play Music"
-
-[node name="Quit_Game" type="Button" parent="CanvasLayer" unique_id=1980025885]
-offset_left = 50.0
-offset_top = 487.0
-offset_right = 250.0
-offset_bottom = 532.0
-text = "Quit Game :/"
-
-[node name="Credit_Button" type="Button" parent="CanvasLayer" unique_id=30979353]
-offset_left = 50.0
-offset_top = 431.0
-offset_right = 250.0
-offset_bottom = 476.0
-text = "Credit"
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasLayer" unique_id=1661597215]
-root_node = NodePath("../..")
-libraries/ = SubResource("AnimationLibrary_ytr4m")
-
-[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer" unique_id=768207761]
+[node name="start" type="TextureButton" parent="CanvasLayer" unique_id=352131501]
 texture_filter = 1
-position = Vector2(911, 550)
-rotation = -3.1415927
-scale = Vector2(10, -10)
-texture = ExtResource("3_mae5d")
-hframes = 10
-vframes = 7
+anchors_preset = -1
+anchor_right = 0.017
+offset_left = 31.0
+offset_top = 235.0
+offset_right = 314.416
+offset_bottom = 339.0
+texture_normal = ExtResource("4_ecwwl")
+texture_pressed = ExtResource("5_kk3ma")
+texture_hover = ExtResource("6_nrnbx")
+stretch_mode = 0
 
-[connection signal="pressed" from="CanvasLayer/Start_Button" to="." method="_on_start_button_pressed"]
-[connection signal="pressed" from="CanvasLayer/Music_Button" to="." method="_on_music_button_pressed"]
-[connection signal="pressed" from="CanvasLayer/Quit_Game" to="." method="_on_quit_game_pressed"]
+[node name="Label" type="Label" parent="CanvasLayer/start" unique_id=342298189]
+layout_mode = 0
+offset_left = 105.0
+offset_top = 21.0
+offset_right = 212.0
+offset_bottom = 86.0
+text = "Start"
+label_settings = SubResource("LabelSettings_h58tq")
+
+[node name="music" type="TextureButton" parent="CanvasLayer" unique_id=2016756978]
+texture_filter = 1
+anchors_preset = -1
+anchor_right = 0.017
+offset_left = 31.0
+offset_top = 330.0
+offset_right = 314.416
+offset_bottom = 434.0
+texture_normal = ExtResource("4_ecwwl")
+texture_pressed = ExtResource("5_kk3ma")
+texture_hover = ExtResource("6_nrnbx")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CanvasLayer/music" unique_id=1933568967]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 21.0
+offset_right = 264.0
+offset_bottom = 86.0
+text = "Play Music"
+label_settings = SubResource("LabelSettings_h58tq")
+
+[node name="credits" type="TextureButton" parent="CanvasLayer" unique_id=1302696605]
+texture_filter = 1
+anchors_preset = -1
+anchor_right = 0.017
+offset_left = 31.0
+offset_top = 422.0
+offset_right = 314.416
+offset_bottom = 526.0
+texture_normal = ExtResource("4_ecwwl")
+texture_pressed = ExtResource("5_kk3ma")
+texture_hover = ExtResource("6_nrnbx")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CanvasLayer/credits" unique_id=1455889875]
+layout_mode = 0
+offset_left = 87.0
+offset_top = 21.0
+offset_right = 236.0
+offset_bottom = 86.0
+text = "Credits"
+label_settings = SubResource("LabelSettings_h58tq")
+
+[node name="exit" type="TextureButton" parent="CanvasLayer" unique_id=236437526]
+texture_filter = 1
+anchors_preset = -1
+anchor_right = 0.017
+offset_left = 31.0
+offset_top = 518.0
+offset_right = 314.416
+offset_bottom = 622.0
+texture_normal = ExtResource("4_ecwwl")
+texture_pressed = ExtResource("5_kk3ma")
+texture_hover = ExtResource("6_nrnbx")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="CanvasLayer/exit" unique_id=1987431893]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 21.0
+offset_right = 219.0
+offset_bottom = 86.0
+text = "Exit"
+label_settings = SubResource("LabelSettings_h1wq0")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1108993812]
+autoplay = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=623214297]
+texture_filter = 1
+position = Vector2(773, 455)
+scale = Vector2(-10, 10)
+sprite_frames = SubResource("SpriteFrames_dgfsc")
+autoplay = "default"
+
+[connection signal="pressed" from="CanvasLayer/start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="CanvasLayer/music" to="." method="_on_music_pressed"]
+[connection signal="pressed" from="CanvasLayer/exit" to="." method="_on_exit_pressed"]
+[connection signal="finished" from="AudioStreamPlayer2D" to="AudioStreamPlayer2D" method="_on_finished"]

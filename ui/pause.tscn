@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://cxxrccsm7spd3"]
+
+[ext_resource type="Script" uid="uid://0o3mm6ktyqr7" path="res://ui/pause.gd" id="1_8aaw5"]
+[ext_resource type="FontFile" uid="uid://ducs25q0o50n4" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_wn0le"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8aaw5"]
+font = ExtResource("2_wn0le")
+font_size = 32
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=713495444]
+process_mode = 3
+
+[node name="Control" type="Control" parent="." unique_id=937417636]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_8aaw5")
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=1196676405]
+layout_mode = 0
+offset_left = -201.0
+offset_top = -116.0
+offset_right = 200.0
+offset_bottom = 119.0
+color = Color(0, 0, 0, 0.27450982)
+
+[node name="title" type="Label" parent="Control" unique_id=456021798]
+layout_mode = 0
+offset_left = -184.0
+offset_top = -69.0
+offset_right = 8.0
+offset_bottom = -37.0
+text = "Pause"
+label_settings = SubResource("LabelSettings_8aaw5")
+
+[node name="resume" type="Button" parent="Control" unique_id=986317020]
+texture_filter = 1
+layout_mode = 0
+offset_left = -183.0
+offset_top = -28.0
+offset_right = 8.0
+offset_bottom = 21.0
+text = "Resume"
+alignment = 0
+
+[node name="menu" type="Button" parent="Control" unique_id=29890859]
+texture_filter = 1
+layout_mode = 0
+offset_left = -183.0
+offset_top = 35.0
+offset_right = 8.0
+offset_bottom = 84.0
+text = "Menu"
+alignment = 0
+
+[node name="Camera2D" type="Camera2D" parent="Control" unique_id=294536297]
+zoom = Vector2(3, 3)
+
+[connection signal="pressed" from="Control/resume" to="Control" method="_on_resume_pressed"]
+[connection signal="pressed" from="Control/menu" to="Control" method="_on_menu_pressed"]
