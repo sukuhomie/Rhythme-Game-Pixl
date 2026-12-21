@@ -14,17 +14,14 @@ i dont like ai, so even tho we used already made music/asset packs we might chan
 
 
 # There is three branches: 
-main (gonna have files when we start merging the two games)
+master (main main branch with merged stuff)
 
-rhythm game side(my side! where i do the music stuff!)
+main (had some issues with git so i had to make a branch for my stuff but its almost the same as master (ill try to fix it soon)
 
-platformer-side (toilarky side where he does the platforiming stuff (hes better than me on that)
-
-
-so download for demos/playable test might not be in the main branch instantly but im def putting the rhhythm game only in the rhythm branch.
+platformer side (we might kill it soon but ig its there)
 
 
-Last update: 20/11/2026
+Last update: 21/12/2026
 
 
 
