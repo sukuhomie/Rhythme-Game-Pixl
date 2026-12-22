@@ -51,16 +51,36 @@ theme_override_font_sizes/font_size = 22
 text = "Your max combo is:"
 
 [node name="you won" type="Label" parent="CanvasLayer" unique_id=1042902165]
+<<<<<<< Updated upstream
 offset_left = 337.0
 offset_top = 59.0
 offset_right = 808.0
+=======
+<<<<<<< Updated upstream
+offset_left = 315.0
+offset_top = 59.0
+offset_right = 786.0
+=======
+offset_left = 318.0
+offset_top = 59.0
+offset_right = 789.0
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 offset_bottom = 149.0
 theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 17
 theme_override_fonts/font = ExtResource("1_lwpct")
 theme_override_font_sizes/font_size = 59
+<<<<<<< Updated upstream
 text = "You Lost..."
+=======
+<<<<<<< Updated upstream
+text = "gg fricking ez"
+=======
+text = "you lost...."
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 horizontal_alignment = 1
 vertical_alignment = 1
 

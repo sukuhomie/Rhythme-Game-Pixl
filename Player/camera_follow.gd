@@ -35,6 +35,7 @@ func _physics_process(delta: float) -> void:
 		fade_in()
 
 func setup_camera_limits():
+	await get_tree().create_timer(0.01).timeout
 	global_position = player.global_position
 	FadeSquare.global_position = player.position
 	

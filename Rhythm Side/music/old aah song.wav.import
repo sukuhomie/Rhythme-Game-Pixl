@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bo7g830uwdgep"
+path="res://.godot/imported/old aah song.wav-174fb4816a355316c2798bc32a098a88.sample"
+
+[deps]
+
+source_file="res://Rhythm Side/music/old aah song.wav"
+dest_files=["res://.godot/imported/old aah song.wav-174fb4816a355316c2798bc32a098a88.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

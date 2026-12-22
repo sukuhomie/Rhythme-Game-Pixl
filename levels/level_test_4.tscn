@@ -5,6 +5,19 @@
 [ext_resource type="PackedScene" uid="uid://d3w2jgjvbuy8c" path="res://Player/player.tscn" id="3_1gdf3"]
 [ext_resource type="Script" uid="uid://du6ng2fo4yuru" path="res://Player/camera_follow.gd" id="4_q1icp"]
 [ext_resource type="Texture2D" uid="uid://c4kvhcvcngmwr" path="res://assets/black_square.png" id="5_1gdf3"]
+<<<<<<< Updated upstream
+=======
+[ext_resource type="Texture2D" uid="uid://b3mej8qlg5d4s" path="res://sprites/map/dungeon_.png" id="6_0pid3"]
+[ext_resource type="Texture2D" uid="uid://x3ofkruxr55n" path="res://sprites/map/staticObjects_.png" id="7_mv1mh"]
+[ext_resource type="Texture2D" uid="uid://bpmblmwtngr3x" path="res://sprites/map/foreground_.png" id="8_qusip"]
+[ext_resource type="PackedScene" uid="uid://c4jv61jkng0ti" path="res://mobs/mobs.tscn" id="9_qusip"]
+<<<<<<< Updated upstream
+=======
+[ext_resource type="PackedScene" uid="uid://d0y5pn7skpjlg" path="res://just_the_returning_thing.tscn" id="9_xdnd2"]
+[ext_resource type="PackedScene" uid="uid://cxxrccsm7spd3" path="res://ui/pause.tscn" id="10_xdnd2"]
+[ext_resource type="FontFile" uid="uid://bomyuuo4juoaj" path="res://assets/fonts/PixelOperator8.ttf" id="11_2fw53"]
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_naajf"]
 texture = ExtResource("2_q1icp")
@@ -236,7 +249,18 @@ sources/0 = SubResource("TileSetAtlasSource_naajf")
 size = Vector2(14, 64)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_q1icp"]
+<<<<<<< Updated upstream
 size = Vector2(64, 32)
+=======
+size = Vector2(84, 32)
+<<<<<<< Updated upstream
+=======
+
+[sub_resource type="LabelSettings" id="LabelSettings_xdnd2"]
+font = ExtResource("11_2fw53")
+font_size = 7
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 
 [node name="level_test_4" type="Node2D" unique_id=1489451877]
 script = ExtResource("1_naajf")
@@ -280,6 +304,7 @@ script = ExtResource("4_q1icp")
 [node name="FadeSquare" type="Sprite2D" parent="Camera/CameraTransition" unique_id=1661916157]
 texture = ExtResource("5_1gdf3")
 
+<<<<<<< Updated upstream
 [node name="BlackSquare2" type="Sprite2D" parent="Camera/CameraTransition" unique_id=1135421895]
 position = Vector2(540, 0)
 scale = Vector2(1.2796112, 0.31854165)
@@ -302,6 +327,27 @@ position = Vector2(-540, 0)
 
 [node name="MarkerRight" type="Marker2D" parent="Camera/CameraMarkers" unique_id=449060770]
 position = Vector2(540, 0)
+=======
+[node name="mobs" parent="." unique_id=1339100771 instance=ExtResource("9_qusip")]
+position = Vector2(942, 64)
+<<<<<<< Updated upstream
+=======
+
+[node name="just the returning thing" parent="." unique_id=1631078341 instance=ExtResource("9_xdnd2")]
+
+[node name="CanvasLayer" parent="." unique_id=713495444 instance=ExtResource("10_xdnd2")]
+
+[node name="Label" type="Label" parent="." unique_id=543394813]
+texture_filter = 1
+offset_left = 886.0
+offset_top = 18.0
+offset_right = 1134.0
+offset_bottom = 53.0
+text = "only mob that works
+"
+label_settings = SubResource("LabelSettings_xdnd2")
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 
 [connection signal="body_entered" from="door_1" to="." method="_on_door_1_body_entered"]
 [connection signal="body_entered" from="door_2" to="." method="_on_door_2_body_entered"]

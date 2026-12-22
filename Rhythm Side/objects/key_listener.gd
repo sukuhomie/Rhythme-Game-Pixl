@@ -85,6 +85,7 @@ func _process(delta):
 						Signals.TookDamage.emit()
 						Signals.GhostTapping.emit()
 						
+						
 				
 				key_to_pop.queue_free()
 				

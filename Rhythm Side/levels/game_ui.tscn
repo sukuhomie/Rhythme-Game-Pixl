@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dpc13ucm0i8fg"]
 
-[ext_resource type="Script" uid="uid://gqt70fqb6nf2" path="res://levels/game_ui.gd" id="1_kdhub"]
-[ext_resource type="FontFile" uid="uid://b3ecvthyla3bu" path="res://art/undertale-deltarune-extended-fixed.otf" id="2_tpbhn"]
-[ext_resource type="Script" uid="uid://c4k1ou4ue4ijw" path="res://levels/score_text.gd" id="2_ul118"]
+[ext_resource type="Script" uid="uid://gqt70fqb6nf2" path="res://Rhythm Side/levels/game_ui.gd" id="1_kdhub"]
+[ext_resource type="FontFile" uid="uid://b3ecvthyla3bu" path="res://Rhythm Side/art/undertale-deltarune-extended-fixed.otf" id="2_tpbhn"]
+[ext_resource type="Script" uid="uid://c4k1ou4ue4ijw" path="res://Rhythm Side/levels/score_text.gd" id="2_ul118"]
 
 [node name="GameUI" type="Control" unique_id=2027056171]
 layout_mode = 3

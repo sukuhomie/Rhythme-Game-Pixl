@@ -1,16 +1,32 @@
 [gd_scene format=3 uid="uid://b8f1ign6hpicr"]
 
+<<<<<<< Updated upstream
 [ext_resource type="PackedScene" uid="uid://dfdglmltorqae" path="res://Rhythm Side/objects/key_listener.tscn" id="1_h3xak"]
 [ext_resource type="FontFile" uid="uid://b3ecvthyla3bu" path="res://Rhythm Side/art/undertale-deltarune-extended-fixed.otf" id="2_icwte"]
+=======
+<<<<<<< Updated upstream
+[ext_resource type="PackedScene" uid="uid://dfdglmltorqae" path="res://objects/key_listener.tscn" id="1_h3xak"]
+[ext_resource type="PackedScene" uid="uid://dpc13ucm0i8fg" path="res://levels/game_ui.tscn" id="2_l1p8s"]
+[ext_resource type="PackedScene" uid="uid://coqj034dvvbeu" path="res://objects/level_editor.tscn" id="4_1wrej"]
+[ext_resource type="PackedScene" uid="uid://ca81mv62frm37" path="res://levels/end_screen.tscn" id="4_n0b0m"]
+[ext_resource type="PackedScene" uid="uid://u4mlwpokql0s" path="res://objects/Health_Bar.tscn" id="5_2i5ty"]
+=======
+[ext_resource type="PackedScene" uid="uid://dfdglmltorqae" path="res://Rhythm Side/objects/key_listener.tscn" id="1_h3xak"]
+>>>>>>> Stashed changes
 [ext_resource type="PackedScene" uid="uid://dpc13ucm0i8fg" path="res://Rhythm Side/levels/game_ui.tscn" id="2_l1p8s"]
 [ext_resource type="PackedScene" uid="uid://coqj034dvvbeu" path="res://Rhythm Side/objects/level_editor.tscn" id="4_1wrej"]
 [ext_resource type="PackedScene" uid="uid://ca81mv62frm37" path="res://Rhythm Side/levels/end_screen.tscn" id="4_n0b0m"]
 [ext_resource type="PackedScene" uid="uid://u4mlwpokql0s" path="res://Rhythm Side/objects/Health_Bar.tscn" id="5_2i5ty"]
+<<<<<<< Updated upstream
 [ext_resource type="Script" uid="uid://tks5d7y1xjtg" path="res://Rhythm Side/objects/heart.gd" id="7_tgalr"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_h58tq"]
 font = ExtResource("2_icwte")
 font_size = 38
+=======
+[ext_resource type="PackedScene" uid="uid://cxxrccsm7spd3" path="res://ui/pause.tscn" id="6_icwte"]
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 
 [sub_resource type="Environment" id="Environment_i5mjo"]
 background_mode = 3
@@ -98,4 +114,12 @@ environment = SubResource("Environment_i5mjo")
 [node name="Heart" parent="." unique_id=1039746734 instance=ExtResource("5_2i5ty")]
 position = Vector2(338, 241)
 scale = Vector2(3, 3)
+<<<<<<< Updated upstream
 script = ExtResource("7_tgalr")
+=======
+<<<<<<< Updated upstream
+=======
+
+[node name="CanvasLayer" parent="." unique_id=713495444 instance=ExtResource("6_icwte")]
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes

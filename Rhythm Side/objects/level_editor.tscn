@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://coqj034dvvbeu"]
 
-[ext_resource type="Script" uid="uid://dudtjhslpl3xx" path="res://objects/level_editor.gd" id="1_agvgh"]
+[ext_resource type="Script" uid="uid://dudtjhslpl3xx" path="res://Rhythm Side/objects/level_editor.gd" id="1_agvgh"]
 
 [node name="LevelEditor" type="Node2D" unique_id=1254549153]
 script = ExtResource("1_agvgh")

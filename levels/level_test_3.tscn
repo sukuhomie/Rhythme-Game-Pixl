@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://c8qlnegv0qnro" path="res://sprites/world_tileset.png" id="2_4x0tm"]
 [ext_resource type="Script" uid="uid://du6ng2fo4yuru" path="res://Player/camera_follow.gd" id="4_wmdub"]
 [ext_resource type="Texture2D" uid="uid://c4kvhcvcngmwr" path="res://assets/black_square.png" id="5_cheej"]
+[ext_resource type="PackedScene" uid="uid://cxxrccsm7spd3" path="res://ui/pause.tscn" id="6_74cr7"]
+[ext_resource type="PackedScene" uid="uid://c4jv61jkng0ti" path="res://mobs/mobs.tscn" id="7_3b1w4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1mej2"]
 texture = ExtResource("2_4x0tm")
@@ -247,7 +249,15 @@ tile_map_data = PackedByteArray("AAAWAAEAAAABAAAAAAAVAAEAAAABAAAAAAAUAAEAAAABAAA
 tile_set = SubResource("TileSet_4x0tm")
 
 [node name="Player" parent="." unique_id=573494458 instance=ExtResource("1_q1ha2")]
+<<<<<<< Updated upstream
 position = Vector2(308, -126)
+=======
+<<<<<<< Updated upstream
+position = Vector2(366, -1)
+=======
+position = Vector2(366, 15)
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 
 [node name="SpawnPoint" type="Node2D" parent="." unique_id=119331952]
 
@@ -270,16 +280,26 @@ position = Vector2(88, 181)
 shape = SubResource("RectangleShape2D_74cr7")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=628537989]
+<<<<<<< Updated upstream
+=======
+<<<<<<< Updated upstream
+position = Vector2(189, 83)
+=======
+position = Vector2(189, 104)
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 zoom = Vector2(3, 3)
 script = ExtResource("4_wmdub")
 
 [node name="Camera" type="Node2D" parent="." unique_id=1553120835]
+position = Vector2(0, 43)
 
 [node name="CameraTransition" type="Node2D" parent="Camera" unique_id=1753315100]
 
 [node name="FadeSquare" type="Sprite2D" parent="Camera/CameraTransition" unique_id=1371647249]
 texture = ExtResource("5_cheej")
 
+<<<<<<< Updated upstream
 [node name="BlackSquare2" type="Sprite2D" parent="Camera/CameraTransition" unique_id=1696033387]
 position = Vector2(540, 0)
 scale = Vector2(1.2796112, 0.31854165)
@@ -303,5 +323,15 @@ position = Vector2(-540, 0)
 [node name="MarkerRight" type="Marker2D" parent="Camera/CameraMarkers" unique_id=923035255]
 position = Vector2(540, 0)
 
+=======
+<<<<<<< Updated upstream
+=======
+[node name="CanvasLayer" parent="." unique_id=713495444 instance=ExtResource("6_74cr7")]
+
+[node name="mobs" parent="." unique_id=1339100771 instance=ExtResource("7_3b1w4")]
+position = Vector2(45, -16)
+
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 [connection signal="body_entered" from="door_1" to="." method="_on_door_1_body_entered"]
 [connection signal="body_entered" from="door_2" to="." method="_on_door_2_body_entered"]

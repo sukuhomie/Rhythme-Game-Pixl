@@ -1,9 +1,8 @@
 [gd_scene format=3 uid="uid://dfdglmltorqae"]
 
-[ext_resource type="Texture2D" uid="uid://kxo1i5w2fa0t" path="res://art/spritesheet_beat.png" id="1_vgigu"]
-[ext_resource type="Script" uid="uid://bujq48asb3uj1" path="res://objects/key_listener.gd" id="2_lfl67"]
-[ext_resource type="AudioStream" uid="uid://dxf7jxk7lv1f1" path="res://music/pop1.wav" id="3_5o700"]
-[ext_resource type="AudioStream" uid="uid://bb8hb52n0ryhq" path="res://music/buzz.mp3" id="4_rphrv"]
+[ext_resource type="Texture2D" uid="uid://kxo1i5w2fa0t" path="res://Rhythm Side/art/spritesheet_beat.png" id="1_vgigu"]
+[ext_resource type="Script" uid="uid://bujq48asb3uj1" path="res://Rhythm Side/objects/key_listener.gd" id="2_lfl67"]
+[ext_resource type="AudioStream" uid="uid://dxf7jxk7lv1f1" path="res://Rhythm Side/music/pop1.wav" id="3_5o700"]
 
 [sub_resource type="Animation" id="Animation_bwb8k"]
 length = 0.001
@@ -67,9 +66,5 @@ libraries/ = SubResource("AnimationLibrary_l7uvb")
 [node name="SFX" type="AudioStreamPlayer2D" parent="." unique_id=113134175]
 stream = ExtResource("3_5o700")
 volume_db = -13.0
-
-[node name="BUZZ" type="AudioStreamPlayer2D" parent="." unique_id=1360621861]
-stream = ExtResource("4_rphrv")
-volume_db = 11.012
 
 [connection signal="timeout" from="RandomSpawnTimer" to="." method="_on_random_spawn_timer_timeout"]

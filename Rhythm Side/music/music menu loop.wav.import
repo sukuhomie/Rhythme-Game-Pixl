@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bmdqtqbm5xlfq"
+path="res://.godot/imported/music menu loop.wav-98c0a851f2170455da5055b5b2f191e2.sample"
+
+[deps]
+
+source_file="res://Rhythm Side/music/music menu loop.wav"
+dest_files=["res://.godot/imported/music menu loop.wav-98c0a851f2170455da5055b5b2f191e2.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

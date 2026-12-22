@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://du6ng2fo4yuru" path="res://Player/camera_follow.gd" id="5_tt56a"]
 [ext_resource type="PackedScene" uid="uid://c4jv61jkng0ti" path="res://mobs/mobs.tscn" id="5_vac4a"]
 [ext_resource type="Texture2D" uid="uid://c4kvhcvcngmwr" path="res://assets/black_square.png" id="5_y0s4v"]
+[ext_resource type="PackedScene" uid="uid://cxxrccsm7spd3" path="res://ui/pause.tscn" id="7_tt56a"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4xtnr"]
 texture = ExtResource("4_sop0g")
@@ -288,6 +289,7 @@ visible = false
 [node name="FadeSquare" type="Sprite2D" parent="Camera/CameraTransition" unique_id=1227503741]
 texture = ExtResource("5_y0s4v")
 
+<<<<<<< Updated upstream
 [node name="BlackSquare2" type="Sprite2D" parent="Camera/CameraTransition" unique_id=474885284]
 position = Vector2(540, 0)
 scale = Vector2(1.2796112, 0.31854165)
@@ -311,5 +313,12 @@ position = Vector2(-540, 0)
 [node name="MarkerRight" type="Marker2D" parent="Camera/CameraMarkers" unique_id=2106399538]
 position = Vector2(540, 0)
 
+=======
+<<<<<<< Updated upstream
+=======
+[node name="CanvasLayer" parent="." unique_id=713495444 instance=ExtResource("7_tt56a")]
+
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 [connection signal="body_entered" from="door_2" to="." method="_on_door_2_body_entered"]
 [connection signal="body_entered" from="door_1" to="." method="_on_door_1_body_entered"]

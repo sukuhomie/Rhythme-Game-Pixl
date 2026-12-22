@@ -184,6 +184,7 @@ func _resource_saved(resource: Resource):
 func setup_plugin() -> void:
 	"""Setup Wakatime plugin, download dependencies if needed, initialize menu"""
 	Utils.plugin_print("Setting up %s" % get_user_agent())
+	
 	check_dependencies()
 
 	main_screen_changed.connect(_main_screen_changed)

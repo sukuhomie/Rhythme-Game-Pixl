@@ -20,8 +20,13 @@ var is_wall_jumping: bool = false
 @onready var wall_jump_ray: RayCast2D = $Ray_cast/ray
 
 func _ready() -> void:
+<<<<<<< Updated upstream
 	velocity.y = 200.0
 
+=======
+<<<<<<< Updated upstream
+	pass
+>>>>>>> Stashed changes
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
@@ -30,7 +35,29 @@ func _physics_process(delta: float) -> void:
 		jump_amount = 1
 		dashing_amount = 1
 	
+<<<<<<< Updated upstream
 	animations()
+=======
+=======
+	Signals.Returning.connect(Returning)
+	
+func Returning():
+	global_position = Signals.player_position
+	Signals.is_returning = false
+	
+func _physics_process(delta: float) -> void:
+	if not is_dashing:
+		velocity.y += 500.0 * delta
+	else:
+		velocity.y = dash_gravity
+	
+>>>>>>> Stashed changes
+	
+	set_animation()
+	horizontal_movement()
+	jump_logic()
+	wall_logic()
+>>>>>>> Stashed changes
 	flip()
 	move_and_slide()
 	
