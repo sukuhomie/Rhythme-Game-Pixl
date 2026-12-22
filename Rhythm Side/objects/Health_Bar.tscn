@@ -1,27 +1,27 @@
 [gd_scene format=3 uid="uid://u4mlwpokql0s"]
 
-[ext_resource type="Texture2D" uid="uid://d16df23dgcydp" path="res://art/Heart.sprite.png" id="1_812y2"]
-[ext_resource type="Script" uid="uid://da6xs41jy2jp5" path="res://objects/heart.gd" id="2_52hx2"]
+[ext_resource type="Script" uid="uid://da6xs41jy2jp5" path="res://Rhythm Side/objects/heart.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d16df23dgcydp" path="res://Rhythm Side/art/Heart.sprite.png" id="2"]
 
 [node name="Node2D" type="Node2D" unique_id=1039746734]
-script = ExtResource("2_52hx2")
+script = ExtResource("1")
 
 [node name="HeartOne" type="Sprite2D" parent="." unique_id=1062185831]
 texture_filter = 1
 position = Vector2(17, 16)
-texture = ExtResource("1_812y2")
+texture = ExtResource("2")
 hframes = 2
 
 [node name="HeartTwo" type="Sprite2D" parent="." unique_id=547472019]
 texture_filter = 1
 position = Vector2(39, 16)
-texture = ExtResource("1_812y2")
+texture = ExtResource("2")
 hframes = 2
 
 [node name="HeartThree" type="Sprite2D" parent="." unique_id=71755761]
 texture_filter = 1
 position = Vector2(61, 16)
-texture = ExtResource("1_812y2")
+texture = ExtResource("2")
 hframes = 2
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=563499667]

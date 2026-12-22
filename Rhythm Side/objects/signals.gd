@@ -1,6 +1,6 @@
 extends Node2D
 
-func _ready() -> void:
+func _ready() -> void :
 	Signals.FightStarting.connect(FightScene)
 
 signal IncrementScore(incr: int)
@@ -15,19 +15,11 @@ signal TookDamage()
 signal GhostTapping()
 signal Started()
 
-<<<<<<< Updated upstream
-var can_take_damage = true
-
-=======
-<<<<<<< Updated upstream
-=======
 signal FightStarting()
 signal Returning()
 
 var can_take_damage = true
 
->>>>>>> Stashed changes
->>>>>>> Stashed changes
 var level: String = ""
 var points: String = ""
 var maxcombo: String = ""
@@ -50,7 +42,7 @@ func FightScene(pos, enemy):
 	player_position = pos
 	print(StartingScene)
 	print(pos)
-	var level_number = RandomNumberGenerator.new().randi_range(1,2)
+	var level_number = RandomNumberGenerator.new().randi_range(1, 2)
 	if level_number == 1:
 		level = "RHYTHM_HELL"
 	else:
@@ -58,8 +50,8 @@ func FightScene(pos, enemy):
 	is_playtesting = false
 	print(level)
 	MusicScene()
-	
-	
+
+
 
 
 

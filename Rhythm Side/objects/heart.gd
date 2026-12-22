@@ -7,15 +7,15 @@ func _ready():
 	Signals.GhostTapping.connect(GhostTapping)
 	Signals.Is_Alive = true
 	hp_count = 3
-	
-	
-	
+
+
+
 func GhostTapping():
 	if Signals.can_take_damage == true:
 		Signals.can_take_damage = false
 		await get_tree().create_timer(1).timeout
 		Signals.can_take_damage = true
-	
+
 func TookDamage():
 	print("hai")
 	if Signals.can_take_damage == true:
@@ -30,7 +30,3 @@ func TookDamage():
 				$HeartOne.frame = 1
 				Signals.Is_Alive = false
 				Signals.is_finished = true
-			
-			
-			
-			

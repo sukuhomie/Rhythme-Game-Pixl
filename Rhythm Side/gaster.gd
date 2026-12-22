@@ -1,17 +1,17 @@
 extends Button
 
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _ready() -> void :
 	pass
 
 
-func _on_pressed() -> void:
+
+func _process(delta: float) -> void :
+	pass
+
+
+func _on_pressed() -> void :
 	Signals.fun_value_66 = true
 	$AudioStreamPlayer2D.play()
 	await get_tree().create_timer(4.73).timeout

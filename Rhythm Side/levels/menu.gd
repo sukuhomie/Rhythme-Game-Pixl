@@ -1,7 +1,7 @@
-extends TextureButton
+extends Button
 
 
 
 
-func _on_pressed() -> void:
+func _on_pressed() -> void :
 	get_tree().change_scene_to_file("res://Rhythm Side/button_test.tscn")

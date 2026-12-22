@@ -1,16 +1,16 @@
 [gd_scene format=3 uid="uid://lygtba4dwai2"]
 
-[ext_resource type="Texture2D" uid="uid://kxo1i5w2fa0t" path="res://art/spritesheet_beat.png" id="1_uuajb"]
-[ext_resource type="Script" uid="uid://ccv5npjgg1ub3" path="res://objects/falling_key.gd" id="2_gvjr8"]
+[ext_resource type="Texture2D" uid="uid://kxo1i5w2fa0t" path="res://Rhythm Side/art/spritesheet_beat.png" id="1"]
+[ext_resource type="Script" uid="uid://ccv5npjgg1ub3" path="res://Rhythm Side/objects/falling_key.gd" id="2"]
 
 [node name="FallingKey" type="Sprite2D" unique_id=601498657]
 texture_filter = 1
 scale = Vector2(3, 3)
-texture = ExtResource("1_uuajb")
+texture = ExtResource("1")
 hframes = 4
 vframes = 4
 frame = 4
-script = ExtResource("2_gvjr8")
+script = ExtResource("2")
 
 [node name="Timer" type="Timer" parent="." unique_id=2007991333]
 wait_time = 5.0

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c4jv61jkng0ti"]
 
-[ext_resource type="Script" uid="uid://ials13y1p8h7" path="res://mobs/mobs.gd" id="1_7uq7u"]
-[ext_resource type="Texture2D" uid="uid://bbvemb7dbf464" path="res://sprites/slime_green.png" id="1_oi4f5"]
+[ext_resource type="Script" uid="uid://ials13y1p8h7" path="res://mobs/mobs.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bbvemb7dbf464" path="res://sprites/slime_green.png" id="2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qkgs8"]
 size = Vector2(16, 11)
@@ -64,7 +64,7 @@ _data = {
 }
 
 [node name="mobs" type="CharacterBody2D" unique_id=1339100771]
-script = ExtResource("1_7uq7u")
+script = ExtResource("1")
 
 [node name="mob_2" type="CollisionShape2D" parent="." unique_id=1639388855]
 light_mask = 2
@@ -79,7 +79,7 @@ libraries/ = SubResource("AnimationLibrary_ek1ar")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=311266144]
 texture_filter = 1
 position = Vector2(0, -12)
-texture = ExtResource("1_oi4f5")
+texture = ExtResource("2")
 hframes = 4
 vframes = 3
 frame = 1

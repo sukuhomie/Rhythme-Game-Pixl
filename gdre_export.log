@@ -1,0 +1,64 @@
+GDRE Tools v2.7.4
+CachyOS Linux #1 SMP PREEMPT_DYNAMIC Wed, 16 Dec 2026 13:00:43 +0000, NVIDIA GeForce RTX 4060 Laptop GPU, vulkan
+Opening file: ~/Documents/builds/Knight of the melodies.pck
+WARNING: Duplicate IDs found in cache:
+  uid://c4t47uj61wtu5 -> res://Rhythm Side/addons/godot_super-wakatime/counter.tscn
+    Replacing with: res://addons/godot_super-wakatime/counter.tscn
+  uid://buxh5pxf02f4g -> res://sprites/map/spring_.png
+    Replacing with: res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/spring_.png
+  uid://cj4dcg4eh0lfy -> res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/autumn_.png
+    Replacing with: res://sprites/map/autumn_.png
+  uid://bsqaq7126kjf2 -> res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/blackout_.png
+    Replacing with: res://sprites/map/blackout_.png
+  uid://b6yw10awk4nwd -> res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/background_/terrain_.png
+    Replacing with: res://sprites/map/terrain_.png
+  uid://cfw88vgcdewhr -> res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/desertDungeon_.png
+    Replacing with: res://sprites/map/desertDungeon_.png
+  uid://b6e02tk5rs57 -> res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/winter_.png
+    Replacing with: res://sprites/map/winter_.png
+  uid://b3mej8qlg5d4s -> res://sprites/map/dungeon_.png
+    Replacing with: res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/dungeon_.png
+  uid://cvox0hdbntt3o -> res://Rhythm Side/addons/godot_super-wakatime/godot_super-wakatime.gd
+    Replacing with: res://addons/godot_super-wakatime/godot_super-wakatime.gd
+  uid://b6b5deqjc1dxr -> res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/summer_.png
+    Replacing with: res://sprites/map/summer_.png
+  uid://cg2vp0pl0l1bs -> res://addons/godot_super-wakatime/utils.gd
+    Replacing with: res://Rhythm Side/addons/godot_super-wakatime/utils.gd
+  uid://bpmblmwtngr3x -> res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/foreground_/foreground_.png
+    Replacing with: res://sprites/map/foreground_.png
+  uid://x3ofkruxr55n -> res://sprites/map/staticObjects_.png
+    Replacing with: res://assets/fourSeasonsPlatformer_ [tileset, version 2.0]/objects_/staticObjects_.png
+  uid://bv3rxl15k7bj6 -> res://addons/godot_super-wakatime/api_key_prompt.tscn
+    Replacing with: res://Rhythm Side/addons/godot_super-wakatime/api_key_prompt.tscn
+   at: load_pack_uid_cache (modules/gdsdecomp/utility/gdre_settings.cpp:2110)
+Loaded 124 imported files
+Detected Engine Version: 4.8.0
+Detected Bytecode Revision: 4.5.0-stable (ebc36a7)
+Verified 252 files, no errors detected!
+Extracted 252 files, no errors detected!
+Recreating plugin configs...
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     35
+Scripts not decompiled:                 0
+Imported resources for export session:  124
+Successfully converted:                 124
+Lossy:                                  15
+Rewrote metadata:                       65
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.8.0 to edit the project.
+
+*******************************************************************************
+

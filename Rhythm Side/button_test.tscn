@@ -1,16 +1,16 @@
 [gd_scene format=3 uid="uid://bxhhx1mpu0bgx"]
 
-[ext_resource type="Script" uid="uid://nblvcro1gulh" path="res://Rhythm Side/button.gd" id="1_3w7xn"]
-[ext_resource type="FontFile" uid="uid://b3ecvthyla3bu" path="res://Rhythm Side/art/undertale-deltarune-extended-fixed.otf" id="1_oxjxj"]
-[ext_resource type="FontFile" uid="uid://dg2gp5k315oyv" path="res://Rhythm Side/art/deltarune.ttf" id="2_oxjxj"]
-[ext_resource type="Script" uid="uid://dfhg6h368x64i" path="res://Rhythm Side/gaster.gd" id="3_7pi6i"]
-[ext_resource type="AudioStream" uid="uid://bh8iqfn0855di" path="res://Rhythm Side/music/windin gaster.mp3" id="4_5qpb4"]
-[ext_resource type="Script" uid="uid://bsyotd83i0dto" path="res://Rhythm Side/leave.gd" id="4_lv1yj"]
-[ext_resource type="AudioStream" uid="uid://bmdqtqbm5xlfq" path="res://Rhythm Side/music/music menu loop.wav" id="7_n11qm"]
-[ext_resource type="Script" uid="uid://b4me7hlqohi5l" path="res://Rhythm Side/audio_stream_player_2d.gd" id="8_6snnt"]
+[ext_resource type="FontFile" uid="uid://b3ecvthyla3bu" path="res://Rhythm Side/art/undertale-deltarune-extended-fixed.otf" id="1"]
+[ext_resource type="FontFile" uid="uid://dg2gp5k315oyv" path="res://Rhythm Side/art/deltarune.ttf" id="2"]
+[ext_resource type="Script" uid="uid://dfhg6h368x64i" path="res://Rhythm Side/gaster.gd" id="3"]
+[ext_resource type="AudioStream" uid="uid://bh8iqfn0855di" path="res://Rhythm Side/music/windin gaster.mp3" id="4"]
+[ext_resource type="Script" uid="uid://nblvcro1gulh" path="res://Rhythm Side/button.gd" id="5"]
+[ext_resource type="Script" uid="uid://bsyotd83i0dto" path="res://Rhythm Side/leave.gd" id="6"]
+[ext_resource type="AudioStream" uid="uid://bmdqtqbm5xlfq" path="res://Rhythm Side/music/music menu loop.wav" id="7"]
+[ext_resource type="Script" uid="uid://b4me7hlqohi5l" path="res://Rhythm Side/audio_stream_player_2d.gd" id="8"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_4w4gr"]
-font = ExtResource("1_oxjxj")
+font = ExtResource("1")
 font_size = 72
 outline_size = 18
 outline_color = Color(0, 0, 0, 1)
@@ -33,13 +33,13 @@ offset_top = 631.0
 offset_right = 49.0
 offset_bottom = 650.0
 offset_transform_enabled = true
-theme_override_fonts/font = ExtResource("2_oxjxj")
+theme_override_fonts/font = ExtResource("2")
 theme_override_font_sizes/font_size = 10
 text = "mystery"
-script = ExtResource("3_7pi6i")
+script = ExtResource("3")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="tung_tung" unique_id=1122868262]
-stream = ExtResource("4_5qpb4")
+stream = ExtResource("4")
 
 [node name="beat" type="Button" parent="." unique_id=98922001]
 offset_left = 320.0
@@ -47,10 +47,10 @@ offset_top = 260.0
 offset_right = 535.78
 offset_bottom = 321.0
 offset_transform_enabled = true
-theme_override_fonts/font = ExtResource("2_oxjxj")
+theme_override_fonts/font = ExtResource("2")
 theme_override_font_sizes/font_size = 26
 text = "beat"
-script = ExtResource("1_3w7xn")
+script = ExtResource("5")
 metadata/_edit_use_anchors_ = true
 
 [node name="RHYTHM_HELL" type="Button" parent="." unique_id=1824267180]
@@ -58,11 +58,11 @@ offset_left = 583.0
 offset_top = 260.0
 offset_right = 829.25
 offset_bottom = 321.0
-theme_override_fonts/font = ExtResource("1_oxjxj")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 26
 text = "original song
 "
-script = ExtResource("1_3w7xn")
+script = ExtResource("5")
 metadata/_edit_use_anchors_ = true
 
 [node name="leave" type="Button" parent="." unique_id=1922083074]
@@ -74,15 +74,15 @@ theme_override_colors/font_color = Color(1, 0.27398866, 0.21327004, 1)
 theme_override_colors/font_hover_color = Color(0.7943986, 3.2247603e-06, 9.62615e-07, 1)
 theme_override_colors/icon_pressed_color = Color(0.099985994, 0.099985994, 0.099985994, 1)
 theme_override_colors/icon_hover_color = Color(0.14767182, 0.14767179, 0.14767179, 1)
-theme_override_fonts/font = ExtResource("1_oxjxj")
+theme_override_fonts/font = ExtResource("1")
 theme_override_font_sizes/font_size = 26
 text = "Leave"
-script = ExtResource("4_lv1yj")
+script = ExtResource("6")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1074801839]
-stream = ExtResource("7_n11qm")
+stream = ExtResource("7")
 autoplay = true
-script = ExtResource("8_6snnt")
+script = ExtResource("8")
 
 [connection signal="pressed" from="tung_tung" to="tung_tung" method="_on_pressed"]
 [connection signal="pressed" from="beat" to="beat" method="_on_pressed"]

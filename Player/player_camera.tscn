@@ -1,33 +1,31 @@
 [gd_scene format=3 uid="uid://bjb72sataiy3w"]
 
-[ext_resource type="Script" uid="uid://db26pxmg2pln1" path="res://Player/player_camera.gd" id="1_0npno"]
-[ext_resource type="Texture2D" uid="uid://c4kvhcvcngmwr" path="res://assets/black_square.png" id="1_ehrhw"]
+[ext_resource type="Texture2D" uid="uid://c4kvhcvcngmwr" path="res://assets/black_square.png" id="1"]
 
 [node name="Camera" type="Node2D" unique_id=327692835]
-script = ExtResource("1_0npno")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1001496400]
 zoom = Vector2(3, 3)
 
 [node name="FadeSquare" type="Sprite2D" parent="." unique_id=1794233673]
-texture = ExtResource("1_ehrhw")
+texture = ExtResource("1")
 
 [node name="Transition" type="Node2D" parent="." unique_id=331475372]
 
 [node name="BlackSquare2" type="Sprite2D" parent="Transition" unique_id=1584192388]
 position = Vector2(541, 3.9999998)
 scale = Vector2(1.2796112, 0.31854165)
-texture = ExtResource("1_ehrhw")
+texture = ExtResource("1")
 
 [node name="BlackSquare3" type="Sprite2D" parent="Transition" unique_id=1719297458]
 position = Vector2(-516, 117)
 scale = Vector2(1.242233, 0.46133336)
-texture = ExtResource("1_ehrhw")
+texture = ExtResource("1")
 
 [node name="BlackSquare1" type="Sprite2D" parent="Transition" unique_id=174923109]
 position = Vector2(-515.99994, -115.00006)
 scale = Vector2(1.2434161, 0.45974758)
-texture = ExtResource("1_ehrhw")
+texture = ExtResource("1")
 
 [node name="Markers" type="Node2D" parent="." unique_id=864834738]
 
